@@ -1,0 +1,47 @@
+{
+    "@context": "https://w3id.org/codemeta/3.0",
+    "@type": "SoftwareSourceCode",
+    "license": {
+        "name": "MIT License",
+        "url": "https://raw.githubusercontent.com/SoftwareUnderstanding/softalias-kg-demo/main/LICENSE",
+        "identifier": "https://spdx.org/licenses/MIT",
+        "spdx_id": "MIT"
+    },
+    "codeRepository": "https://github.com/SoftwareUnderstanding/softalias-kg-demo",
+    "issueTracker": "https://github.com/SoftwareUnderstanding/softalias-kg-demo/issues",
+    "dateCreated": "2023-01-15",
+    "dateModified": "2023-09-13",
+    "downloadUrl": "https://github.com/SoftwareUnderstanding/softalias-kg-demo/releases",
+    "name": "softalias-kg-demo",
+    "programmingLanguage": [
+        "Vue",
+        "Python"
+    ],
+    "softwareRequirements": [
+        "axios@^1.3.5",
+        "core-js@^3.8.3",
+        "graphdb@^3.0.0",
+        "jaro-winkler@^0.2.8",
+        "sparql-client-2@^0.6.3",
+        "vue@^3.2.13",
+        "vue-router@^4.1.6",
+        "@babel/core@^7.12.16",
+        "@babel/eslint-parser@^7.12.16",
+        "@vue/cli-plugin-babel@~5.0.0",
+        "@vue/cli-plugin-eslint@~5.0.0",
+        "@vue/cli-service@~5.0.0",
+        "eslint@^7.32.0",
+        "eslint-plugin-vue@^8.0.3"
+    ],
+    "author": [
+        {
+            "@type": "Organization",
+            "@id": "https://github.com/SoftwareUnderstanding"
+        }
+    ],
+    "developmentStatus": "moved",
+    "readme": "https://raw.githubusercontent.com/SoftwareUnderstanding/softalias-kg-demo/main/README.md",
+    "description": [
+        "This is an initial repository containing the scripts to transform the CZI dataset into RDF"
+    ]
+}
